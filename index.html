@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Santhosh Kumar | Frontend Developer</title>
+    
+</head>
+<body>
+    <header>
+    <h2 class="logo">Portfolio</h2>
+    <i class='bx bx-menu' id="menu-icon"></i>
+    <nav>
+        <a href="#about" style="--i:1" class="active">About</a>
+        <a href="#education" style="--i:2">Education</a>
+        <a href="#skills" style="--i:3">Skills</a>
+        <a href="#projects" style="--i:4">Projects</a>
+        <a href="#contact" style="--i:5">Contact</a>
+    </nav>
+</header>
+
+<section id="about" class="section">
+    <div class="home-content">
+            <div class="home-img">
+                <img src="IMG_7733.JPG.jpeg" alt="Profile Picture">
+            </div>
+        <h1>Hi, I'm <span>Santhosh Kumar</span></h1>
+        <h3>Frontend Developer</h3>
+        <p>
+            Frontend Developer specializing in React.js and modern JavaScript, focused on building scalable, high-performance web applications. Experienced in REST API integration, reusable component architecture, and responsive UI design. Committed to writing clean, maintainable code and delivering impactful user experiences
+        </p>
+        
+        <div class="btn-group">
+            <a href="Santhosh_Resume.pdf" download class="btn">Download Resume</a>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </div>
+</section>
+
+<section id="education" class="section animate-scroll">
+    <h2>Education</h2>
+    <div class="card">
+        <h3>B.Tech - Computer Science Engineering</h3>
+        <p>SRM University AP</p>
+        <p>2021 - 2025</p>
+    </div>
+    <div class="card">
+        <h3>Board of Intermediate - MPC</h3>
+        <p>Sri Chaitanya Junior College</p>
+        <p>2019 - 2021</p>
+    </div>
+    <div class="card">
+        <h3>Board of Secondary Education</h3>
+        <p>Sri Chaitanya Techno School</p>
+        <p>2019</p>
+    </div>
+</section>
+
+<section id="skills" class="section animate-scroll">
+    <h2>My Skills</h2>
+
+    <h3 class="skill-category">Frontend Development</h3>
+    <div class="skills-container">
+        <div class="skill"><i class='bx bxl-html5'></i> HTML</div>
+        <div class="skill"><i class='bx bxl-css3'></i> CSS</div>
+        <div class="skill"><i class='bx bxl-javascript'></i> JavaScript</div>
+        <div class="skill"><i class='bx bxl-react'></i> ReactJS</div>
+    </div>
+
+    <h3 class="skill-category">Backend Development</h3>
+    <div class="skills-container">
+        <div class="skill"><i class='bx bxl-nodejs'></i> NodeJS</div>
+        <div class="skill"><i class='bx bxl-python'></i> Python</div>
+        <div class="skill"><i class='bx bxs-data'></i> MySQL</div>
+    </div>
+
+    <h3 class="skill-category">Tools</h3>
+    <div class="skills-container">
+        <div class="skill"><i class='bx bxl-git'></i> Git</div>
+        <div class="skill"><i class='bx bxl-github'></i> GitHub</div>
+        <div class="skill"><i class='bx bxl-visual-studio'></i> VS Code</div>
+    </div>
+</section>
+
+<section id="projects" class="section animate-scroll">
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+        <div class="card">
+            <h3>To-Do List Application</h3>
+            <p>I built a modern task management web application where users can add tasks with priority, date, and time, filter them based on status, and toggle dark mode. The application uses JavaScript for dynamic DOM updates and LocalStorage to persist data after page refresh</p>
+            <div class="social-icons">
+                <a href="https://gollapallisanthosh.github.io/To-do-List/" target="_blank"><i class='bx bx-link-external'></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Contact Management System</h3>
+            <p>Contact Manager Application built using React, Axios, React Router, Bootstrap, and json-server.
+            This project supports full CRUD operations (Create, Read, Update, Delete) with a clean UI and loading spinner</p>
+            <div class="social-icons">
+                <a href="" target="_blank"><i class='bx bx-link-external'></i></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Learning Management System</h3>
+            <p>Learning Management System built with React that allows students to browse, enroll, and watch courses, while educators can manage and publish their courses through a dedicated dashboard</p>
+            <div class="social-icons">
+                <a href="https://lms-frontend-theta-five.vercel.app/" target="_blank"><i class='bx bx-link-external'></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section animate-scroll">
+    <h2>Contact Me</h2>
+
+    <form action="#">
+        <div class="input-box">
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email Address">
+        </div>
+        <div class="input-box">
+            <input type="number" placeholder="Mobile Number">
+            <input type="text" placeholder="Email Subject">
+        </div>
+        <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+        <input type="submit" value="Send Message" class="btn">
+    </form>
+
+    <div class="social-icons">
+        <a href="https://github.com/gollapallisanthosh" target="_blank">
+            <i class='bx bxl-github'></i>
+        </a>
+        <a href="https://www.linkedin.com/in/gollapalli-santhosh-1194a924b/" target="_blank">
+            <i class='bx bxl-linkedin'></i>
+        </a>
+        <a href="#" target="_blank"><i class='bx bxl-twitter'></i></a>
+        <a href="#" target="_blank"><i class='bx bxl-instagram'></i></a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Santhosh Kumar. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
